@@ -1,5 +1,7 @@
 # AURA — Autonomous University Response and Action
 
+**GitHub repository:** [mo-naafi/AURA](https://github.com/mo-naafi/AURA)
+
 > *"REPORT. TRACK. RESOLVE. IMPROVE."*  
 > **Department of Computer Science & Engineering, TKM College of Engineering (TKMCE)**  
 > Academic Course: APJ Abdul Kalam Technological University (KTU) CST205 / CSL203 — Advanced Programming Java Project
@@ -61,7 +63,7 @@ All deliverables and modules map directly to the approved presentation assignmen
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/muhammedrinshidvpr-coder/AURA.git
+git clone https://github.com/mo-naafi/AURA.git
 cd AURA
 
 # 2. Apply Database Schema and Seed Data in Supabase SQL Editor
